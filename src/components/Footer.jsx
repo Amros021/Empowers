@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone } from 'lucide-react';
+import { Mail } from 'lucide-react';
 export default function Footer() {
     return (
         <footer className="w-full bg-dark text-background pt-24 pb-12 px-6 rounded-t-[4rem] relative z-30 mt-[-2rem]">
@@ -52,7 +52,6 @@ export default function Footer() {
                         <h4 className="font-mono text-xs tracking-widest text-background/40 uppercase mb-6">Contact</h4>
                         <ul className="space-y-6 font-sans text-base text-background/90 font-medium">
                             <li><a href="mailto:info@empowers.nl" className="hover:text-accent transition-colors flex items-center gap-3"><Mail className="w-4 h-4 text-accent" /> info@empowers.nl</a></li>
-                            <li><a href="tel:+31630802980" className="hover:text-accent transition-colors flex items-center gap-3"><Phone className="w-4 h-4 text-accent" /> +31630802980</a></li>
                         </ul>
                     </div>
                 </div>
