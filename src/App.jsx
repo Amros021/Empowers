@@ -431,6 +431,35 @@ const BlogPostMetaAdsCoachesTrainersLeads = React.lazy(() => import('./pages/Blo
 const BlogPostConcurrentieanalyseOnlineCheckConcurrent = React.lazy(() => import('./pages/BlogPostConcurrentieanalyseOnlineCheckConcurrent'));
 const BlogPostLinkGoogleAdsGoogleAnalytics = React.lazy(() => import('./pages/BlogPostLinkGoogleAdsGoogleAnalytics'));
 const BlogPostCallOnlyCampagnesGoogleAds = React.lazy(() => import('./pages/BlogPostCallOnlyCampagnesGoogleAds'));
+const BlogPostGoedeConversieratioGoogleAds = React.lazy(() => import('./pages/BlogPostGoedeConversieratioGoogleAds'));
+const BlogPostGeoTargetingGoogleAds = React.lazy(() => import('./pages/BlogPostGeoTargetingGoogleAds'));
+const BlogPostConcurrentendataSeoVerbeteren = React.lazy(() => import('./pages/BlogPostConcurrentendataSeoVerbeteren'));
+const BlogPostSeoRankingFactorenVaakGemist = React.lazy(() => import('./pages/BlogPostSeoRankingFactorenVaakGemist'));
+const BlogPostSemrushVsAhrefsSeoTool = React.lazy(() => import('./pages/BlogPostSemrushVsAhrefsSeoTool'));
+const BlogPostVerbeterSeoNieuweWebsite = React.lazy(() => import('./pages/BlogPostVerbeterSeoNieuweWebsite'));
+const BlogPostLlmstxtZouWebsiteHebben = React.lazy(() => import('./pages/BlogPostLlmstxtZouWebsiteHebben'));
+const BlogPostVerschilTussenGeoTraditioneleSeo = React.lazy(() => import('./pages/BlogPostVerschilTussenGeoTraditioneleSeo'));
+const BlogPostHergebruikBestaandeContentMeerdereKanalen = React.lazy(() => import('./pages/BlogPostHergebruikBestaandeContentMeerdereKanalen'));
+const BlogPostBouwMaillijstContentMarketing = React.lazy(() => import('./pages/BlogPostBouwMaillijstContentMarketing'));
+const BlogPostSchrijfOvertuigendeAdvertentieteksten = React.lazy(() => import('./pages/BlogPostSchrijfOvertuigendeAdvertentieteksten'));
+const BlogPostDalendOrganischBereikSocialMedia = React.lazy(() => import('./pages/BlogPostDalendOrganischBereikSocialMedia'));
+const BlogPostVideoAdvertentiesMetaFormatsSpecs = React.lazy(() => import('./pages/BlogPostVideoAdvertentiesMetaFormatsSpecs'));
+const BlogPostCatalogusadvertentiesMetaAdsWebshop = React.lazy(() => import('./pages/BlogPostCatalogusadvertentiesMetaAdsWebshop'));
+const BlogPostChatgptAdsVsGoogleAdsVsMetaAds = React.lazy(() => import('./pages/BlogPostChatgptAdsVsGoogleAdsVsMetaAds'));
+const BlogPostChatgptAdsUitbestedenBureau = React.lazy(() => import('./pages/BlogPostChatgptAdsUitbestedenBureau'));
+const BlogPostAiAdsStrategie2026GoogleMetaChatgpt = React.lazy(() => import('./pages/BlogPostAiAdsStrategie2026GoogleMetaChatgpt'));
+const BlogPostChatgptAdsConversietrackingAttributie = React.lazy(() => import('./pages/BlogPostChatgptAdsConversietrackingAttributie'));
+const BlogPostChatgptAdsAdvertentietekstenConverteren = React.lazy(() => import('./pages/BlogPostChatgptAdsAdvertentietekstenConverteren'));
+const BlogPostChatgptAdsLokaleBedrijvenMkb = React.lazy(() => import('./pages/BlogPostChatgptAdsLokaleBedrijvenMkb'));
+const BlogPostChatgptAdsB2bLeadgeneratie = React.lazy(() => import('./pages/BlogPostChatgptAdsB2bLeadgeneratie'));
+const BlogPostChatgptAdsKostenCpcCpmBudget = React.lazy(() => import('./pages/BlogPostChatgptAdsKostenCpcCpmBudget'));
+const BlogPostAdverterenChatgptEersteCampagne = React.lazy(() => import('./pages/BlogPostAdverterenChatgptEersteCampagne'));
+const BlogPostChatgptAdsTargetingDoelgroepOpties = React.lazy(() => import('./pages/BlogPostChatgptAdsTargetingDoelgroepOpties'));
+const BlogPostChatgptAdsEcommerceProductadvertenties = React.lazy(() => import('./pages/BlogPostChatgptAdsEcommerceProductadvertenties'));
+const BlogPostMetaAdsConversieCampagneOpzetten = React.lazy(() => import('./pages/BlogPostMetaAdsConversieCampagneOpzetten'));
+const BlogPostPasContentstrategieAiZoekgedrag = React.lazy(() => import('./pages/BlogPostPasContentstrategieAiZoekgedrag'));
+const BlogPostAiSystemenWebsiteInhoudBegrijpen = React.lazy(() => import('./pages/BlogPostAiSystemenWebsiteInhoudBegrijpen'));
+const BlogPostGeoVriendelijkeBlogposts = React.lazy(() => import('./pages/BlogPostGeoVriendelijkeBlogposts'));
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -763,6 +792,35 @@ function App() {
           <Route path="/blogs/algemeen/concurrentieanalyse-online-check-concurrent" element={<BlogPostConcurrentieanalyseOnlineCheckConcurrent />} />
           <Route path="/blogs/google-ads/link-google-ads-google-analytics" element={<BlogPostLinkGoogleAdsGoogleAnalytics />} />
           <Route path="/blogs/google-ads/call-only-campagnes-google-ads" element={<BlogPostCallOnlyCampagnesGoogleAds />} />
+          <Route path="/blogs/google-ads/goede-conversieratio-google-ads" element={<BlogPostGoedeConversieratioGoogleAds />} />
+          <Route path="/blogs/google-ads/geo-targeting-google-ads-regionaal" element={<BlogPostGeoTargetingGoogleAds />} />
+          <Route path="/blogs/seo/concurrentendata-om-seo-te-verbeteren" element={<BlogPostConcurrentendataSeoVerbeteren />} />
+          <Route path="/blogs/seo/seo-ranking-factoren-vaak-gemist" element={<BlogPostSeoRankingFactorenVaakGemist />} />
+          <Route path="/blogs/seo/semrush-vs-ahrefs-seo-tool" element={<BlogPostSemrushVsAhrefsSeoTool />} />
+          <Route path="/blogs/seo/verbeter-seo-nieuwe-website" element={<BlogPostVerbeterSeoNieuweWebsite />} />
+          <Route path="/blogs/geo/llmstxt-zou-website-hebben" element={<BlogPostLlmstxtZouWebsiteHebben />} />
+          <Route path="/blogs/geo/verschil-tussen-geo-traditionele-seo" element={<BlogPostVerschilTussenGeoTraditioneleSeo />} />
+          <Route path="/blogs/strategie/hergebruik-bestaande-content-meerdere-kanalen" element={<BlogPostHergebruikBestaandeContentMeerdereKanalen />} />
+          <Route path="/blogs/strategie/bouw-maillijst-content-marketing" element={<BlogPostBouwMaillijstContentMarketing />} />
+          <Route path="/blogs/algemeen/schrijf-overtuigende-advertentieteksten" element={<BlogPostSchrijfOvertuigendeAdvertentieteksten />} />
+          <Route path="/blogs/algemeen/dalend-organisch-bereik-social-media" element={<BlogPostDalendOrganischBereikSocialMedia />} />
+          <Route path="/blogs/social-ads/video-advertenties-meta-formats-specs" element={<BlogPostVideoAdvertentiesMetaFormatsSpecs />} />
+          <Route path="/blogs/social-ads/catalogusadvertenties-meta-ads-webshop" element={<BlogPostCatalogusadvertentiesMetaAdsWebshop />} />
+          <Route path="/blogs/social-ads/meta-ads-conversie-campagne-opzetten" element={<BlogPostMetaAdsConversieCampagneOpzetten />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-vs-google-ads-vs-meta-ads" element={<BlogPostChatgptAdsVsGoogleAdsVsMetaAds />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-uitbesteden-bureau" element={<BlogPostChatgptAdsUitbestedenBureau />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-b2b-leadgeneratie" element={<BlogPostChatgptAdsB2bLeadgeneratie />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-kosten-cpc-cpm-budget" element={<BlogPostChatgptAdsKostenCpcCpmBudget />} />
+          <Route path="/blogs/ai-ads/adverteren-chatgpt-eerste-campagne" element={<BlogPostAdverterenChatgptEersteCampagne />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-targeting-doelgroep-opties" element={<BlogPostChatgptAdsTargetingDoelgroepOpties />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-ecommerce-productadvertenties" element={<BlogPostChatgptAdsEcommerceProductadvertenties />} />
+          <Route path="/blogs/ai-ads/ai-ads-strategie-2026-google-meta-chatgpt" element={<BlogPostAiAdsStrategie2026GoogleMetaChatgpt />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-conversietracking-attributie" element={<BlogPostChatgptAdsConversietrackingAttributie />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-advertentieteksten-converteren" element={<BlogPostChatgptAdsAdvertentietekstenConverteren />} />
+          <Route path="/blogs/ai-ads/chatgpt-ads-lokale-bedrijven-mkb" element={<BlogPostChatgptAdsLokaleBedrijvenMkb />} />
+          <Route path="/blogs/geo/pas-contentstrategie-ai-zoekgedrag" element={<BlogPostPasContentstrategieAiZoekgedrag />} />
+          <Route path="/blogs/geo/ai-systemen-website-inhoud-begrijpen" element={<BlogPostAiSystemenWebsiteInhoudBegrijpen />} />
+          <Route path="/blogs/geo/geo-vriendelijke-blogposts" element={<BlogPostGeoVriendelijkeBlogposts />} />
           <Route path="/blogs/geo/generative-engine-optimization-complete-gids-2026" element={<BlogPostGenerativeEngineOptimizationCompleteGids2026 />} />
           <Route path="/blogs/geo/generative-engine-optimization-webshops" element={<BlogPostGenerativeEngineOptimizationWebshops />} />
           <Route path="/blogs/geo/generative-engine-optimization-uitbesteden" element={<BlogPostGenerativeEngineOptimizationUitbesteden />} />
